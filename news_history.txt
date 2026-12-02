@@ -90314,3 +90314,180 @@ CrowdStrike splashes $44B on Zscaler, customers brace for the bill (Score: 0)
 - Demand for skills in AI-augmented tools like Cisco AI Canvas and Palo Alto Precision AI is growing.
 - Certifications such as Cisco DevNet (evolving to CCNA/CCNP Automation) are critical for 2026.
 - Zero Trust Architecture (ZTA) expertise, supported by tools like Prisma and Duo, is increasingly required.
+
+--- Top 25 News Summary for 2026-12-02 11:53  ---
+
+AI Cyberattacks Leave Businesses Less Time to Respond (Score: 6)
+- Summary: Artificial intelligence agents are giving cyberattackers a faster way to exploit familiar weaknesses. Recent reports from Microsoft, Palo Alto Networks and the U.K.’s National Cyber Security Centre describe attackers using agents to scan exposed systems, test…
+- Source: https://www.pymnts.com/cybersecurity/2026/ai-cyberattacks-leave-businesses-less-time-to-respond/
+- Date: 2026-11-30
+- Vendors: Palo Alto Networks, Microsoft
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Cybersecurity in AI era: Dark AI used to breach 19 firms at once | Nikesh Arora, Palo Alto Network (Score: 6)
+- Summary: Artificial intelligence is transforming cybersecurity, but it is also creating new threats. Palo Alto Networks CEO Nikesh Arora highlights how Dark AI was used to breach 19 firms simultaneously, raising serious concerns about the scale and sophistication of A…
+- Source: https://economictimes.indiatimes.com/news/company/corporate-trends/cybersecurity-in-ai-era-dark-ai-used-to-breach-19-firms-at-once-nikesh-arora-palo-alto-network/videoshow/136183117.cms
+- Date: 2026-11-26
+- Vendors: Palo Alto Networks
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Marlowe raises $277M to build inference clusters with chips from Nvidia rivals (Score: 4)
+- Summary: Artificial intelligence infrastructure startup Marlowe AI Inc. has closed a $227 million seed round led by Accel. Bessemer, Altimeter, Emergence Capital and a number of other institutional bakers chipped in as well. They were joined by a large group of angel …
+- Source: https://siliconangle.com/2026/11/24/marlowe-raises-277m-to-build-inference-clusters-with-chips-from-nvidia-rivals/
+- Date: 2026-11-24
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Amazon Virtual Private Cloud (Amazon VPC) SSE connect helps secure network access (Score: 2)
+- Summary: Today, AWS announces VPC SSE connect, a new capability that simplifies secure access to applications on your AWS network, starting with networks built on AWS Transit Gateway and AWS Cloud WAN. In a few clicks, SSE connect provides built-in network access and …
+- Source: https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga/
+- Date: 2026-11-29
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Palo Alto Networks CEO warns Anthropic’s Mythos makes hacking easier (Score: 2)
+- Summary: AI-driven cyberattacks are accelerating, demanding urgent enhancements in corporate cybersecurity to counteract rapidly evolving threats.
+The post Palo Alto Networks CEO warns Anthropic’s Mythos makes hacking easier appeared first on Crypto Briefing.
+- Source: https://cryptobriefing.com/palo-alto-ceo-warns-ai-hacking-risks/
+- Date: 2026-11-26
+- Vendors: Palo Alto Networks
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Fujitsu unveils vulnerability assessment service via OpenAI tie-up (Score: 2)
+- Summary: Fujitsu has deepened its cybersecurity partnership with OpenAI, signing up to the Daybreak Defense Network and launching a new AI-driven vulnerability assessment service.
+- Source: https://www.verdict.co.uk/fujitsu-unveils-vulnerability-assessment-service-via-openai-tie-up/
+- Date: 2026-11-26
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+InfraTrust warns of exploited supply chain flaws in network appliances (Score: 2)
+- Summary: Eclypsium's November InfraTrust report warns that most infrastructure security advisories addressing exploited vulnerabilities over the past month involve flaws in third-party software bundled into products rather than code developed by the vendors themselves…
+- Source: https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/
+- Date: 2026-11-25
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Palo Alto Networks Takes Over La Quinta For New PGA Series (Score: 2)
+- Summary: The American Express tournament ends its run in 2028 as Palo Alto Networks steps in. Here is why the PGA Tour's new Challenger Series changes the game for fans and players.
+- Source: https://gamedaychatter.com/palo-alto-networks-takes-over-la-quinta-for-new-pga-series/
+- Date: 2026-11-24
+- Vendors: Palo Alto Networks
+- Topics: None
+
+Koepka's return allowed 3 players to move up a spot in the final FedEx Cup standings (Score: 2)
+- Summary: (AP) — PGA Tour players were allowed to move up in the FedEx Cup standings and on the career money list in 2022 to account for the defections to LIV Golf. Now three players will be able to move up their status because of someone who came back.
+- Source: https://sports.yahoo.com/articles/koepkas-return-allowed-3-players-161751990.html
+- Date: 2026-11-24
+- Vendors: None
+- Topics: None
+
+Priscilla Chan founded a school, 10 years later and after $125 million-plus in funding, board voted to close it, after it learned that ... (Score: 0)
+- Summary: After a decade of operation, the Primary School, co-founded by Priscilla Chan, will be shutting down due to funding constraints. The Chan Zuckerberg Initiative will cease support after the 2025-26 academic year. Although the school offered essential health se…
+- Source: https://timesofindia.indiatimes.com/technology/tech-news/priscilla-chan-founded-a-school-10-years-later-and-after-125-million-plus-in-funding-board-voted-to-close-it-after-it-learned-that-/articleshow/136300142.cms
+- Date: 2026-11-30
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Show HN: Offline Python table extractor for digital and scanned PDFs (Score: 0)
+- Summary: 100% local Python PDF &amp; image table extractor to schema-matched CSVs, Markdown, JSON &amp; DataFrames — OpenCV + PDFium text fast path + RapidOCR (CPU/CUDA/ROCm, zero OS binaries). - vitali84/p...
+- Source: https://github.com/vitali84/pdf-to-csv-table-extactor
+- Date: 2026-11-28
+- Vendors: None
+- Topics: None
+
+Jensen Huang returns, but controversies keep growing around Nvidia (Score: 0)
+- Summary: Jensen Huang’s back, and not everyone is happy with that. Nvidia’s board reversed the resignation of its former and current-again CEO Monday, apparently under pressure from the well-known business genius and lame-duck President Donald Trump, who worried that …
+- Source: https://siliconangle.com/2026/11/27/jensen-huang-returns-but-controversies-keep-growing-around-nvidia/
+- Date: 2026-11-27
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Deepfake Musk, Fake Ransomware Heroes, and a Spy in a Palo Alto Coffee Shop: This Week in Security Was Wild (Score: 0)
+- Summary: Plus: Bulgaria discovers hackers have been inside its government for five years, a GTA 6 leak gets bigger, and a White House cyber chief is out. Here's what you missed while you were eating turkey.
+While many of us here in the United States are enjoying a lit…
+- Source: https://uk.pcmag.com/security/168653/deepfake-musk-fake-ransomware-heroes-and-a-spy-in-a-palo-alto-coffee-shop-this-week-in-security-was
+- Date: 2026-11-27
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Walmart reveals bold new delivery tactic to tackle demand in Los Angeles (Score: 0)
+- Summary: Walmart will be invading the Los Angeles skies next year, dropping groceries straight into residents' yards by drones.
+- Source: https://nypost.com/2026/11/26/us-news/walmart-plans-drone-deliveries-across-los-angeles-starting-in-2027/
+- Date: 2026-11-27
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+GreenboneOS: NGINX2Root (CVE-2026-123007) and Apache Roller (CVE-2026-129448): One Has a Public PoC, One Is Already Exploited (Score: 0)
+- Summary: NGINX sits in front of a huge share of the web, and this week researchers at Xint showed that five flaws in it can each lead to remote code execution. They call the set NGINX2Root, because a sixth bug, in the Linux kernel, turns the NGINX worker’s limited acc…
+- Source: https://www.greenbone.net/en/blog/nginx2root-apache-roller-cve-2026-123007-cve-2026-129448/
+- Date: 2026-11-26
+- Vendors: None
+- Topics: None
+
+Leonardo DiCaprio joins fight with fewer than 1,000 individuals trying to save a critically endangered Chilean frog from a power project involving 72 towers (Score: 0)
+- Summary: Leonardo DiCaprio has raised concerns about a power transmission project in Chile that threatens the Pehuenche spiny frog. The project plans to build high-voltage towers across the critically endangered species' habitat, prompting conservationists' alarm. DiC…
+- Source: https://timesofindia.indiatimes.com/world/rest-of-world/leonardo-dicaprio-joins-fight-with-fewer-than-1000-individuals-trying-to-save-a-critically-endangered-chilean-frog-from-a-power-project-involving-72-towers/articleshow/135963123.cms
+- Date: 2026-11-26
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Here’s What Exhibitors You Can Expect at Frieze Los Angeles Next Year (Score: 0)
+- Summary: The 2027 edition of Frieze Los Angeles will run February 25–28 at the Santa Monica Airport, and feature 102 exhibitors like Perrotin.
+- Source: http://robbreport.com/shelter/art-collectibles/frieze-los-angeles-2027-exhibitors-1238863092/
+- Date: 2026-11-25
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Palo Alto Fixes Fragnesia Kernel Bug Chained With PHP2Shell in Firewall Attacks (Score: 0)
+- Summary: Palo Alto fixed Fragnesia after attackers chained it with PHP2Shell to root firewalls
+- Source: https://www.infosecurity-magazine.com/news/palo-alto-fragnesia-php2shell-fix/
+- Date: 2026-11-25
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+saknussemm 0.9.0 (Score: 0)
+- Summary: Structure-safe post-OCR correction of heritage transcriptions (ALTO, PAGE XML) — parsers, rewriters, hyphenation reconciler, span edit protocol.
+- Source: https://pypi.org/project/saknussemm/0.9.0/
+- Date: 2026-11-25
+- Vendors: None
+- Topics: None
+
+saknussemm added to PyPI (Score: 0)
+- Summary: Structure-safe post-OCR correction of heritage transcriptions (ALTO, PAGE XML) — parsers, rewriters, hyphenation reconciler, span edit protocol.
+- Source: https://pypi.org/project/saknussemm/
+- Date: 2026-11-25
+- Vendors: None
+- Topics: None
+
+SMYD1 trimethylates myosin K129 to restrain cardiomyocyte hypercontractility (Score: 0)
+- Summary: How the muscle-specific enzyme SMYD1 regulates heart contraction and contributes to inherited heart disease has remained unclear. Here, the authors show that SMYD1 modifies the motor protein myosin to restrain heart-cell contraction, linking loss of this acti…
+- Source: https://www.nature.com/articles/s41467-026-79720-1.pdf
+- Date: 2026-11-25
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Frieze Los Angeles Lines Up 102 Exhibitors for 2027 Edition (Score: 0)
+- Summary: The upcoming edition of Frieze Los Angeles will feature 102 exhibitors and run February 25–28 at the Santa Monica Airport.
+- Source: https://www.artnews.com/art-news/market/frieze-los-angeles-2027-exhibitor-list-1234807432/
+- Date: 2026-11-24
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+CrowdStrike And Zscaler: The Pre-Black Friday $43 Billion Deal (Score: 0)
+- Summary: On Monday, November 23 after a short period of speculation, CrowdStrike confirmed its intention to acquire Zscaler in an all-stock deal valued $43.9B, making it the largest yet cybersecurity acquisition. Unsurprisingly, the primary motivation appears to be gr…
+- Source: https://www.forrester.com/blogs/crowdstrike-and-zscaler-the-pre-black-friday-43-billion-deal/
+- Date: 2026-11-24
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+CrowdStrike splashes $44B on Zscaler, customers brace for the bill (Score: 0)
+- Summary: Record-breaking cybersecurity deal promises tighter integration, but sysadmins fear higher prices and vendor lock-in
+- Source: https://www.theregister.com/security/2026/11/24/crowdstrike-splashes-44b-on-zscaler-customers-brace-for-the-bill/5311877
+- Date: 2026-11-24
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+=== Changes in Network Engineering Job Skills and Certifications ===
+- Demand for skills in AI-augmented tools like Cisco AI Canvas and Palo Alto Precision AI is growing.
+- Certifications such as Cisco DevNet (evolving to CCNA/CCNP Automation) are critical for 2026.
+- Zero Trust Architecture (ZTA) expertise, supported by tools like Prisma and Duo, is increasingly required.
