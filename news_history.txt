@@ -90626,3 +90626,174 @@ Here’s What Exhibitors You Can Expect at Frieze Los Angeles Next Year (Score: 
 - Demand for skills in AI-augmented tools like Cisco AI Canvas and Palo Alto Precision AI is growing.
 - Certifications such as Cisco DevNet (evolving to CCNA/CCNP Automation) are critical for 2026.
 - Zero Trust Architecture (ZTA) expertise, supported by tools like Prisma and Duo, is increasingly required.
+
+--- Top 25 News Summary for 2026-12-04 21:32  ---
+
+AI Cyberattacks Leave Businesses Less Time to Respond (Score: 6)
+- Summary: Artificial intelligence agents are giving cyberattackers a faster way to exploit familiar weaknesses. Recent reports from Microsoft, Palo Alto Networks and the U.K.’s National Cyber Security Centre describe attackers using agents to scan exposed systems, test…
+- Source: https://www.pymnts.com/cybersecurity/2026/ai-cyberattacks-leave-businesses-less-time-to-respond/
+- Date: 2026-11-30
+- Vendors: Palo Alto Networks, Microsoft
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+What is post-quantum cryptography and why are tech giants urging its use? (Score: 4)
+- Summary: Cybersecurity agencies, banks and technology companies are urging organizations to replace the encryption that protects online banking, messaging apps and software updates after significant advances were made in artificial intelligence, which have heightened …
+- Source: https://www.cbc.ca/news/world/post-quantum-cryptography-artificial-intelligence-encryption-9.7446816
+- Date: 2026-12-03
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+xsiampy 0.1.0.dev0 (Score: 2)
+- Summary: Unofficial, typed Python client (sync + async) for the Palo Alto Networks Cortex XSIAM REST APIs.
+- Source: https://pypi.org/project/xsiampy/0.1.0.dev0/
+- Date: 2026-12-02
+- Vendors: Palo Alto Networks
+- Topics: None
+
+xsiampy added to PyPI (Score: 2)
+- Summary: Unofficial, typed Python client (sync + async) for the Palo Alto Networks Cortex XSIAM REST APIs.
+- Source: https://pypi.org/project/xsiampy/
+- Date: 2026-12-02
+- Vendors: Palo Alto Networks
+- Topics: None
+
+nornir-sot added to PyPI (Score: 2)
+- Summary: Discover network devices with Nornir and sync them into a source of truth (NetBox, Infrahub, or your own sink)
+- Source: https://pypi.org/project/nornir-sot/
+- Date: 2026-12-02
+- Vendors: None
+- Topics: None
+
+Cybersecurity Stocks Benefit From A Surge In AI Hacks (Score: 2)
+- Summary: Microsoft Outlook went down for hours, the FAA grounded all flights, several major banks and brokerages experienced system shutdowns, and the NSA's internal classified network suffered an outage. Before this recent ominous spate of problems, we began writing …
+- Source: https://realinvestmentadvice.com/resources/blog/cybersecurity-stocks-benefit-from-a-surge-in-ai-hacks/
+- Date: 2026-12-02
+- Vendors: Microsoft
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Amazon Virtual Private Cloud (Amazon VPC) SSE connect helps secure network access (Score: 2)
+- Summary: Today, AWS announces VPC SSE connect, a new capability that simplifies secure access to applications on your AWS network, starting with networks built on AWS Transit Gateway and AWS Cloud WAN. In a few clicks, SSE connect provides built-in network access and …
+- Source: https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga/
+- Date: 2026-11-29
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Palo Alto Networks CEO warns Anthropic’s Mythos makes hacking easier (Score: 2)
+- Summary: AI-driven cyberattacks are accelerating, demanding urgent enhancements in corporate cybersecurity to counteract rapidly evolving threats.
+The post Palo Alto Networks CEO warns Anthropic’s Mythos makes hacking easier appeared first on Crypto Briefing.
+- Source: https://cryptobriefing.com/palo-alto-ceo-warns-ai-hacking-risks/
+- Date: 2026-11-26
+- Vendors: Palo Alto Networks
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Cybersecurity stocks rally as encryption concerns weigh on crypto shares (Score: 0)
+- Summary: Shares in cybersecurity giants like Fortinet and CrowdStrike experienced a notable rise after US government officials advocated for stronger encryption methods due to potential threats from quantum computing. This prompted major tech companies to align with t…
+- Source: https://m.economictimes.com/markets/us-stocks/wall-street-guide/cybersecurity-stocks-rally-as-encryption-concerns-weigh-on-crypto-shares/articleshow/136433331.cms
+- Date: 2026-12-03
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Bitcoin crash nears $1.5 trillion wipeout as D.C. and Big Tech sound encryption alarm (Score: 0)
+- Summary: Bitcoin is crashing, down nearly $1.5 trillion from its record high last year. The latest leg down came hours after a late-night warning from Washington and Big Tech about the future of encryption.Measured from 5 p.m. ET Wednesday, bitcoin (BTC-USD) is down o…
+- Source: https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html
+- Date: 2026-12-03
+- Vendors: None
+- Topics: None
+
+A costly disconnect between marketed vulnerability disclosures and practical reality (Score: 0)
+- Summary: AI-driven discovery is accelerating vulnerability disclosures, but the level of attention a disclosure garners does not indicate how likely it is that a threat actor may exploit it. That likelihood, not the headline, should drive response and remediation deci…
+- Source: https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality
+- Date: 2026-12-03
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+parse-pagexml 0.2.1 (Score: 0)
+- Summary: Parse PageXML and ALTO files and build segmentation/transcription datasets from them
+- Source: https://pypi.org/project/parse-pagexml/0.2.1/
+- Date: 2026-12-03
+- Vendors: None
+- Topics: None
+
+GreenboneOS: NFS2ROOT (CVE-2026-99362): Pre-Auth Heap Overflow in the Linux NFS Server (Score: 0)
+- Summary: NFS2ROOT (CVE-2026-99362) is a heap overflow in nfsd, the NFS server built into the Linux kernel. NCSC-NL states that an attacker can run arbitrary code on a vulnerable system without authentication. The CVE record lists kernels from version 3.16 up to the fi…
+- Source: https://www.greenbone.net/en/blog/nfs2root-linux-nfs-vulnerability-cve-2026-99362/
+- Date: 2026-12-03
+- Vendors: None
+- Topics: None
+
+Everything New on Streaming in December 2026: Netflix, HBO Max and More (Score: 0)
+- Summary: We've made it to the end of the year
+The post Everything New on Streaming in December 2026: Netflix, HBO Max and More appeared first on TheWrap.
+- Source: https://www.thewrap.com/creative-content/what-to-watch/new-on-streaming-services-december-2026/
+- Date: 2026-12-03
+- Vendors: None
+- Topics: None
+
+A large silo beneath a Nasrid–Morisco house in the Albaicín (Granada, Spain): Evidence for a possible Iberian communal storage structure (Score: 0)
+- Summary: This article examines a large underground silo recently identified beneath the courtyard of the Casa de las Palomas, “House of Doves”, a Nasrid–Morisco house located in the Albaicín district of the city of Granada (Andalucía, Spain). Unlike the well-known Nas…
+- Source: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363905
+- Date: 2026-12-02
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Author Correction: 5-year outcomes of chemotherapy de-escalation in HER2-positive early breast cancer and exploratory circulating tumor DNA analyses from the randomized phase 2 PHERGain trial (Score: 0)
+- Summary: Nature Medicine - Author Correction: 5-year outcomes of chemotherapy de-escalation in HER2-positive early breast cancer and exploratory circulating tumor DNA analyses from the randomized phase 2...
+- Source: https://www.nature.com/articles/s41591-026-04797-6
+- Date: 2026-12-02
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+NVIDIA GTC DC: Vera RTX PRO Servers Due in 1H 2027, Cerebras Decode Behind GB300 Prefill, and a 72-GPU Orbital Rack (Score: 0)
+- Summary: NVIDIA used GTC DC in Washington to introduce the Vera RTX PRO Server, an air-cooled MGX system for agent workloads that is due from Cisco, Dell Technologies, HPE, and Lenovo starting in the first half of 2027. The company also detailed a reference design wit…
+- Source: https://www.storagereview.com/news/nvidia-gtc-dc-vera-rtx-pro-server-cerebras-prefill-decode-kyber-galaxy-openshell
+- Date: 2026-12-01
+- Vendors: Cisco, HPE
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Show HN: GoModel – an open-source AI gateway – LiteLLM alternative (Score: 0)
+- Summary: In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I'm grateful for the warm and enthusiastic reactions.Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decided to migrate from …
+- Source: https://gomodel.enterpilot.io/
+- Date: 2026-12-01
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Priscilla Chan founded a school, 10 years later and after $125 million-plus in funding, board voted to close it, after it learned that ... (Score: 0)
+- Summary: After a decade of operation, the Primary School, co-founded by Priscilla Chan, will be shutting down due to funding constraints. The Chan Zuckerberg Initiative will cease support after the 2025-26 academic year. Although the school offered essential health se…
+- Source: https://timesofindia.indiatimes.com/technology/tech-news/priscilla-chan-founded-a-school-10-years-later-and-after-125-million-plus-in-funding-board-voted-to-close-it-after-it-learned-that-/articleshow/136300142.cms
+- Date: 2026-11-30
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Show HN: Offline Python table extractor for digital and scanned PDFs (Score: 0)
+- Summary: 100% local Python PDF &amp; image table extractor to schema-matched CSVs, Markdown, JSON &amp; DataFrames — OpenCV + PDFium text fast path + RapidOCR (CPU/CUDA/ROCm, zero OS binaries). - vitali84/p...
+- Source: https://github.com/vitali84/pdf-to-csv-table-extactor
+- Date: 2026-11-28
+- Vendors: None
+- Topics: None
+
+Jensen Huang returns, but controversies keep growing around Nvidia (Score: 0)
+- Summary: Jensen Huang’s back, and not everyone is happy with that. Nvidia’s board reversed the resignation of its former and current-again CEO Monday, apparently under pressure from the well-known business genius and lame-duck President Donald Trump, who worried that …
+- Source: https://siliconangle.com/2026/11/27/jensen-huang-returns-but-controversies-keep-growing-around-nvidia/
+- Date: 2026-11-27
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Deepfake Musk, Fake Ransomware Heroes, and a Spy in a Palo Alto Coffee Shop: This Week in Security Was Wild (Score: 0)
+- Summary: Plus: Bulgaria discovers hackers have been inside its government for five years, a GTA 6 leak gets bigger, and a White House cyber chief is out. Here's what you missed while you were eating turkey.
+While many of us here in the United States are enjoying a lit…
+- Source: https://uk.pcmag.com/security/168653/deepfake-musk-fake-ransomware-heroes-and-a-spy-in-a-palo-alto-coffee-shop-this-week-in-security-was
+- Date: 2026-11-27
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Walmart reveals bold new delivery tactic to tackle demand in Los Angeles (Score: 0)
+- Summary: Walmart will be invading the Los Angeles skies next year, dropping groceries straight into residents' yards by drones.
+- Source: https://nypost.com/2026/11/26/us-news/walmart-plans-drone-deliveries-across-los-angeles-starting-in-2027/
+- Date: 2026-11-27
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+=== Changes in Network Engineering Job Skills and Certifications ===
+- Demand for skills in AI-augmented tools like Cisco AI Canvas and Palo Alto Precision AI is growing.
+- Certifications such as Cisco DevNet (evolving to CCNA/CCNP Automation) are critical for 2026.
+- Zero Trust Architecture (ZTA) expertise, supported by tools like Prisma and Duo, is increasingly required.
