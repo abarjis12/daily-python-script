@@ -91345,3 +91345,188 @@ NVIDIA GTC DC: Vera RTX PRO Servers Due in 1H 2027, Cerebras Decode Behind GB300
 - Demand for skills in AI-augmented tools like Cisco AI Canvas and Palo Alto Precision AI is growing.
 - Certifications such as Cisco DevNet (evolving to CCNA/CCNP Automation) are critical for 2026.
 - Zero Trust Architecture (ZTA) expertise, supported by tools like Prisma and Duo, is increasingly required.
+
+--- Top 25 News Summary for 2026-12-09 00:12  ---
+
+Kora Security launches with $20M to build and run AI agents for security teams (Score: 4)
+- Summary: Applied artificial intelligence cybersecurity startup Kora Security Ltd. formally launched today with $20 million in new funding to build and run AI agents for enterprise security teams. Founded in July, Kora offers tailored AI solutions for security teams th…
+- Source: https://siliconangle.com/2026/12/07/kora-security-launches-with-20m-to-build-and-run-ai-agents-for-security-teams/
+- Date: 2026-12-07
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights (Score: 4)
+- Summary: The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and lau…
+- Source: https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/
+- Date: 2026-12-06
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+DoorDash Reports AI-Assisted Data Breach Affecting User Contact Information (Score: 4)
+- Summary: DoorDash Inc. said unauthorized actors used artificial intelligence (AI) tools to gain access to information about its users during a five-week period, according to a notice the company posted on its help center. The food delivery company said it discovered t…
+- Source: https://www.naturalnews.com/2026-12-06-doordash-reports-ai-data-breach-user-info.html
+- Date: 2026-12-06
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+F5 to acquire AI agent security specialist Zenity for $700M (Score: 4)
+- Summary: F5 Inc. is buying Zenity Ltd., a startup that helps enterprises prevent their artificial intelligence agents from misusing business data. The companies stated on Thursday that the deal is worth about $700 million. According to CTech, that’s a $200 million pre…
+- Source: https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/
+- Date: 2026-12-04
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+What is post-quantum cryptography and why are tech giants urging its use? (Score: 4)
+- Summary: Cybersecurity agencies, banks and technology companies are urging organizations to replace the encryption that protects online banking, messaging apps and software updates after significant advances were made in artificial intelligence, which have heightened …
+- Source: https://www.cbc.ca/news/world/post-quantum-cryptography-artificial-intelligence-encryption-9.7446816
+- Date: 2026-12-03
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+This Week In Security: Air Force Cloud Breach, 1Password Hacked, usb2shell, Crypto Bombshells (Score: 2)
+- Summary: Last week we wrapped up a bad month for federal networks, and the holiday weekend didn’t slow things down. Reuters reports that attackers have breached Cloud One, the Air Force’s …read more
+- Source: https://hackaday.com/2026/12/04/this-week-in-security-air-force-cloud-breach-1password-hacked-usb2shell-crypto-bombshells/
+- Date: 2026-12-04
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+xsiampy 0.1.0.dev0 (Score: 2)
+- Summary: Unofficial, typed Python client (sync + async) for the Palo Alto Networks Cortex XSIAM REST APIs.
+- Source: https://pypi.org/project/xsiampy/0.1.0.dev0/
+- Date: 2026-12-02
+- Vendors: Palo Alto Networks
+- Topics: None
+
+xsiampy added to PyPI (Score: 2)
+- Summary: Unofficial, typed Python client (sync + async) for the Palo Alto Networks Cortex XSIAM REST APIs.
+- Source: https://pypi.org/project/xsiampy/
+- Date: 2026-12-02
+- Vendors: Palo Alto Networks
+- Topics: None
+
+nornir-sot added to PyPI (Score: 2)
+- Summary: Discover network devices with Nornir and sync them into a source of truth (NetBox, Infrahub, or your own sink)
+- Source: https://pypi.org/project/nornir-sot/
+- Date: 2026-12-02
+- Vendors: None
+- Topics: None
+
+Cybersecurity Stocks Benefit From A Surge In AI Hacks (Score: 2)
+- Summary: Microsoft Outlook went down for hours, the FAA grounded all flights, several major banks and brokerages experienced system shutdowns, and the NSA's internal classified network suffered an outage. Before this recent ominous spate of problems, we began writing …
+- Source: https://realinvestmentadvice.com/resources/blog/cybersecurity-stocks-benefit-from-a-surge-in-ai-hacks/
+- Date: 2026-12-02
+- Vendors: Microsoft
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Cyberattacks cause LG Energy shutdown, derail Japan’s biggest IPO (Score: 0)
+- Summary: Efforts to safeguard systems are causing problems of their own, with Standard Chartered Plc suffering one of its most extensive digital banking service outages across key markets in Asia and Africa over the weekend.
+- Source: https://www.bloomberg.com/news/articles/2026-12-07/cyberattacks-cause-lg-energy-shutdown-derail-biggest-japan-ipo
+- Date: 2026-12-07
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Lisp machines refuse to stay consigned to the parentheses of history (Score: 0)
+- Summary: Genera development resumes while AI-assisted emulators give vintage Symbolics software another life
+- Source: https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377
+- Date: 2026-12-06
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Hackers exploit critical JetBrains TeamCity flaw one day after disclosure (Score: 0)
+- Summary: Hackers exploited a critical JetBrains TeamCity flaw one day after disclosure, impersonating build agents to steal secrets and tamper with software builds. JetBrains disclosed CVE-2026-136858 (CVSS score of 9.1), a critical authentication bypass in TeamCity O…
+- Source: https://securityaffairs.com/204721/hacking/hackers-exploit-critical-jetbrains-teamcity-flaw-one-day-after-disclosure.html
+- Date: 2026-12-05
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Hackers Hit the NSA, FIFA, and 1Password, and the NSA Says to Ditch Your Encryption Immediately (Score: 0)
+- Summary: Your 1Password vault is safe, but plenty else wasn't this week, from FIFA's servers to a system the CIA relies on.
+It’s been quite a week in security. While many of us were looking for great deals over Black Friday and Cyber Monday, hackers were busy looking …
+- Source: https://uk.pcmag.com/security/168882/hackers-hit-the-nsa-fifa-and-1password-and-the-nsa-says-to-ditch-your-encryption
+- Date: 2026-12-04
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+New shows and movies to watch this weekend: Netflix’s ‘Pride and Prejudice’ + more (Score: 0)
+- Summary: ...plus new seasons of Bad Monkey, It's Florida, Man, and more.
+- Source: https://decider.com/2026/12/04/new-shows-and-movies-to-watch-this-weekend-netflix-pride-and-prejudice/
+- Date: 2026-12-04
+- Vendors: None
+- Topics: None
+
+Hackers Hit the NSA, FIFA, and 1Password, and the NSA Says to Ditch Your Encryption 'Immediately' (Score: 0)
+- Summary: Your 1Password vault is safe, but plenty else wasn't this week, from FIFA's servers to a system the CIA relies on.
+It’s been quite a week in security. While many of us were looking for great deals over Black Friday and Cyber Monday, hackers were busy looking …
+- Source: https://uk.pcmag.com/security/168882/hackers-hit-the-nsa-fifa-and-1password-and-the-nsa-says-to-ditch-your-encryption-immediately
+- Date: 2026-12-04
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss (Score: 0)
+- Summary: 'This is a strategic call to arms. It is not a tactical emergency'
+- Source: https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463
+- Date: 2026-12-04
+- Vendors: None
+- Topics: None
+
+Cybersecurity stocks rally as encryption concerns weigh on crypto shares (Score: 0)
+- Summary: Shares in cybersecurity giants like Fortinet and CrowdStrike experienced a notable rise after US government officials advocated for stronger encryption methods due to potential threats from quantum computing. This prompted major tech companies to align with t…
+- Source: https://m.economictimes.com/markets/us-stocks/wall-street-guide/cybersecurity-stocks-rally-as-encryption-concerns-weigh-on-crypto-shares/articleshow/136433331.cms
+- Date: 2026-12-03
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Bitcoin crash nears $1.5 trillion wipeout as D.C. and Big Tech sound encryption alarm (Score: 0)
+- Summary: Bitcoin is crashing, down nearly $1.5 trillion from its record high last year. The latest leg down came hours after a late-night warning from Washington and Big Tech about the future of encryption.Measured from 5 p.m. ET Wednesday, bitcoin (BTC-USD) is down o…
+- Source: https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html
+- Date: 2026-12-03
+- Vendors: None
+- Topics: None
+
+A costly disconnect between marketed vulnerability disclosures and practical reality (Score: 0)
+- Summary: AI-driven discovery is accelerating vulnerability disclosures, but the level of attention a disclosure garners does not indicate how likely it is that a threat actor may exploit it. That likelihood, not the headline, should drive response and remediation deci…
+- Source: https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality
+- Date: 2026-12-03
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+parse-pagexml 0.2.1 (Score: 0)
+- Summary: Parse PageXML and ALTO files and build segmentation/transcription datasets from them
+- Source: https://pypi.org/project/parse-pagexml/0.2.1/
+- Date: 2026-12-03
+- Vendors: None
+- Topics: None
+
+GreenboneOS: NFS2ROOT (CVE-2026-99362): Pre-Auth Heap Overflow in the Linux NFS Server (Score: 0)
+- Summary: NFS2ROOT (CVE-2026-99362) is a heap overflow in nfsd, the NFS server built into the Linux kernel. NCSC-NL states that an attacker can run arbitrary code on a vulnerable system without authentication. The CVE record lists kernels from version 3.16 up to the fi…
+- Source: https://www.greenbone.net/en/blog/nfs2root-linux-nfs-vulnerability-cve-2026-99362/
+- Date: 2026-12-03
+- Vendors: None
+- Topics: None
+
+Everything New on Streaming in December 2026: Netflix, HBO Max and More (Score: 0)
+- Summary: We've made it to the end of the year
+The post Everything New on Streaming in December 2026: Netflix, HBO Max and More appeared first on TheWrap.
+- Source: https://www.thewrap.com/creative-content/what-to-watch/new-on-streaming-services-december-2026/
+- Date: 2026-12-03
+- Vendors: None
+- Topics: None
+
+A large silo beneath a Nasrid–Morisco house in the Albaicín (Granada, Spain): Evidence for a possible Iberian communal storage structure (Score: 0)
+- Summary: This article examines a large underground silo recently identified beneath the courtyard of the Casa de las Palomas, “House of Doves”, a Nasrid–Morisco house located in the Albaicín district of the city of Granada (Andalucía, Spain). Unlike the well-known Nas…
+- Source: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363905
+- Date: 2026-12-02
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Author Correction: 5-year outcomes of chemotherapy de-escalation in HER2-positive early breast cancer and exploratory circulating tumor DNA analyses from the randomized phase 2 PHERGain trial (Score: 0)
+- Summary: Nature Medicine - Author Correction: 5-year outcomes of chemotherapy de-escalation in HER2-positive early breast cancer and exploratory circulating tumor DNA analyses from the randomized phase 2...
+- Source: https://www.nature.com/articles/s41591-026-04797-6
+- Date: 2026-12-02
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+=== Changes in Network Engineering Job Skills and Certifications ===
+- Demand for skills in AI-augmented tools like Cisco AI Canvas and Palo Alto Precision AI is growing.
+- Certifications such as Cisco DevNet (evolving to CCNA/CCNP Automation) are critical for 2026.
+- Zero Trust Architecture (ZTA) expertise, supported by tools like Prisma and Duo, is increasingly required.
