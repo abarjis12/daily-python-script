@@ -92088,3 +92088,188 @@ John Deere Classic heading to PGA Tour Challenger Series in 2028 (Score: 0)
 - Demand for skills in AI-augmented tools like Cisco AI Canvas and Palo Alto Precision AI is growing.
 - Certifications such as Cisco DevNet (evolving to CCNA/CCNP Automation) are critical for 2026.
 - Zero Trust Architecture (ZTA) expertise, supported by tools like Prisma and Duo, is increasingly required.
+
+--- Top 25 News Summary for 2026-12-13 05:17  ---
+
+Kora Security launches with $20M to build and run AI agents for security teams (Score: 4)
+- Summary: Applied artificial intelligence cybersecurity startup Kora Security Ltd. formally launched today with $20 million in new funding to build and run AI agents for enterprise security teams. Founded in July, Kora offers tailored AI solutions for security teams th…
+- Source: https://siliconangle.com/2026/12/07/kora-security-launches-with-20m-to-build-and-run-ai-agents-for-security-teams/
+- Date: 2026-12-07
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights (Score: 4)
+- Summary: The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and lau…
+- Source: https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/
+- Date: 2026-12-06
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+DoorDash Reports AI-Assisted Data Breach Affecting User Contact Information (Score: 4)
+- Summary: DoorDash Inc. said unauthorized actors used artificial intelligence (AI) tools to gain access to information about its users during a five-week period, according to a notice the company posted on its help center. The food delivery company said it discovered t…
+- Source: https://www.naturalnews.com/2026-12-06-doordash-reports-ai-data-breach-user-info.html
+- Date: 2026-12-06
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+U.S. CISA adds JetBrains TeamCity, Fortinet, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog (Score: 2)
+- Summary: U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds JetBrains TeamCity, Fortinet, Microsoft Windows, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (C…
+- Source: https://securityaffairs.com/205223/hacking/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+- Date: 2026-12-11
+- Vendors: Palo Alto Networks, Microsoft
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+U.S. CISA adds JetBrains TeamCity, Fortinet, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog (Score: 2)
+- Summary: U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds JetBrains TeamCity, Fortinet, Microsoft Windows, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (C…
+- Source: https://securityaffairs.com/205223/uncategorized/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+- Date: 2026-12-11
+- Vendors: Palo Alto Networks, Microsoft
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Cabinet minister Stephen Kinnock facing calls to explain why details of wife's shares in tech giant given NHS contract were not published in register (Score: 2)
+- Summary: Stephen Kinnock, the Welsh Secretary, is married to former Danish prime minister Helle Thorning-Schmidt who owns shares in the US cybersecurity firm Palo Alto Networks.
+- Source: https://www.dailymail.com/news/article-16360637/Cabinet-minister-facing-calls-explain-details-wifes-shares-not-publicly-disclosed.html
+- Date: 2026-12-10
+- Vendors: Palo Alto Networks
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Fortinet, F5 and Palo Alto Networks confirm attacks on their products (Score: 2)
+- Summary: NemesIIS isn’t the only vulnerability attackers are exploiting this week: Fortinet, F5, and Palo Alto Networks have all confirmed in-the-wild attacks on their products. Fortinet has flagged exploitation of CVE-2026-147577 in FortiManager. F5 has warned that i…
+- Source: https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/
+- Date: 2026-12-10
+- Vendors: Palo Alto Networks
+- Topics: None
+
+Sanas wants to put its speech AI in your next phone call (Score: 2)
+- Summary: The speech AI company expects annual recurring revenue to reach about $105 million this year and is expanding its Palo Alto workforce as it pursues mobile network customers.
+- Source: https://biztoc.com/x/1a17fcad27a7897c
+- Date: 2026-12-09
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network (Score: 2)
+- Summary: At its AI and Autonomy event in Palo Alto today, Rivian unveiled the D2 — a purpose-built robotaxi version of its mid-sized R2 SUV. The new badge serves as both a nod to the Star Wars droid and a way to distinguish its autonomous fleet from consumer-owned veh…
+- Source: https://biztoc.com/x/713f75a8a2ac45b3
+- Date: 2026-12-09
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network (Score: 2)
+- Summary: At its AI and Autonomy event in Palo Alto today, Rivian unveiled the D2 — a purpose-built robotaxi version of its mid-sized R2 SUV. The new badge serves as both a nod to the Star Wars droid and a way to distinguish its autonomous fleet from consumer-owned veh…
+- Source: https://biztoc.com/x/841c8901a896fc90
+- Date: 2026-12-09
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network (Score: 2)
+- Summary: At its AI and Autonomy event in Palo Alto today, Rivian unveiled the D2 - a purpose-built robotaxi version of its mid-sized R2 SUV. The new badge serves as both a nod to the Star Wars droid and a way to distinguish its autonomous fleet from consumer-owned veh…
+- Source: https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv
+- Date: 2026-12-09
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Cybersecurity M&A Roundup: 31 Deals Announced in November 2026 (Score: 2)
+- Summary: CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals.
+The post Cybersecurity M&A Roundup: 31 Deals Announced in November 2026 appeared first on SecurityWeek.
+- Source: https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/
+- Date: 2026-12-08
+- Vendors: Palo Alto Networks, IBM
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+This Week In Security: Shaky Curves, NemesIIS, HashiCorp Keys, Malicious Slicers (Score: 0)
+- Summary: Last week we ended with the NSA telling National Security Systems to move to post-quantum cryptography immediately, citing discoveries disclosed by unnamed “frontier SI companies,” and [Filippo Valsorda] reading between …read more
+- Source: https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/
+- Date: 2026-12-11
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+tunnelholder 0.2.1 (Score: 0)
+- Summary: Command-line tool to reach servers behind Cisco AnyConnect, Palo Alto GlobalProtect or Tailscale over SSH from a Mac or Linux workstation, with the VPNs running on a Linux holder.
+- Source: https://pypi.org/project/tunnelholder/0.2.1/
+- Date: 2026-12-11
+- Vendors: Cisco
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+tunnelholder 0.2.0 (Score: 0)
+- Summary: Command-line tool to reach servers behind Cisco AnyConnect, Palo Alto GlobalProtect or Tailscale over SSH from a Mac or Linux workstation, with the VPNs running on a Linux holder.
+- Source: https://pypi.org/project/tunnelholder/0.2.0/
+- Date: 2026-12-11
+- Vendors: Cisco
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Microsoft Rushes Emergency Patch for Actively Exploited IIS Flaw as NemesIIS Attacks Hit Thousands of Servers (Score: 0)
+- Summary: Microsoft has released an emergency update for an actively exploited IIS vulnerability, urging organisations to prioritise internet-facing servers and check for exposed machine keys or sensitive data.
+- Source: https://www.ibtimes.com.au/microsoft-emergency-iis-security-update-active-exploitation-1880287
+- Date: 2026-12-11
+- Vendors: Microsoft
+- Topics: None
+
+Highlights from Fortune Brainstorm AI San Francisco (Score: 0)
+- Summary: Cyber concerns were a major theme of the conference, but so too was AI's impact on knowledge work.
+- Source: https://fortune.com/2026/12/10/highlights-from-fortune-brainstorm-ai-san-francisco-2/
+- Date: 2026-12-11
+- Vendors: Cisco
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Brunello Cucinelli on Rodeo Drive Flagship, Hollywood Friends (Score: 0)
+- Summary: Brunello Cucinelli marks the relocation of his Rodeo Drive flagship and discussed the Italian luxury house's growing success in the U.S. market.
+- Source: https://wwd.com/business-news/retail/brunello-cucinelli-rodeo-drive-flagship-hollywood-friends-1239486766/
+- Date: 2026-12-10
+- Vendors: None
+- Topics: None
+
+Bay Area is sending eight football teams to state bowl games. Here's how they match up (Score: 0)
+- Summary: Here's a rundown of eight games Friday and Saturday for the 2026 State Bowl Championships that feature greater Bay Area high school football squads, including six Metro teams.
+- Source: https://www.sfchronicle.com/sports/high-school/article/bay-area-football-teams-earned-8-state-bowl-bids-22570010.php
+- Date: 2026-12-10
+- Vendors: None
+- Topics: None
+
+CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM) (Score: 0)
+- Summary: Related content: CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM) CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severi…
+- Source: https://security.paloaltonetworks.com/CVE-2026-0335
+- Date: 2026-12-09
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH) (Score: 0)
+- Summary: Related content: CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM) CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severi…
+- Source: https://security.paloaltonetworks.com/PAN-SA-2026-0016
+- Date: 2026-12-09
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM) (Score: 0)
+- Summary: Related content: CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM) CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severi…
+- Source: https://security.paloaltonetworks.com/CVE-2026-0343
+- Date: 2026-12-09
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM) (Score: 0)
+- Summary: Related content: CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM) CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severi…
+- Source: https://security.paloaltonetworks.com/CVE-2026-0333
+- Date: 2026-12-09
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+AI Uncovers Severe Windows Server Flaw, and Hackers Are Already Exploiting It (Score: 0)
+- Summary: The flaw, CVE-2026-142748, also known as NemesIIS, received a severity score of 9.8 from Microsoft. Security firms are now detecting active exploitation.
+A severe vulnerability in Microsoft’s popular Windows web server software is raising fears of mass exploi…
+- Source: https://uk.pcmag.com/ai/168974/ai-uncovers-severe-windows-server-flaw-and-hackers-are-already-exploiting
+- Date: 2026-12-09
+- Vendors: Microsoft
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+AI Uncovers Severe Windows Server Flaw, and Hackers Are Already Exploiting It (Score: 0)
+- Summary: The flaw, CVE-2026-142748, also known as NemesIIS, received a severity score of 9.8 from Microsoft. Security firms are now detecting active exploitation.
+A severe vulnerability in Microsoft’s popular Windows web server software is raising fears of mass exploi…
+- Source: https://uk.pcmag.com/ai/168974/ai-uncovers-severe-windows-server-flaw-and-hackers-are-already-exploiting-it
+- Date: 2026-12-09
+- Vendors: Microsoft
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+=== Changes in Network Engineering Job Skills and Certifications ===
+- Demand for skills in AI-augmented tools like Cisco AI Canvas and Palo Alto Precision AI is growing.
+- Certifications such as Cisco DevNet (evolving to CCNA/CCNP Automation) are critical for 2026.
+- Zero Trust Architecture (ZTA) expertise, supported by tools like Prisma and Duo, is increasingly required.
