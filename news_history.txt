@@ -92823,3 +92823,223 @@ Brunello Cucinelli on Rodeo Drive Flagship, Hollywood Friends (Score: 0)
 - Demand for skills in AI-augmented tools like Cisco AI Canvas and Palo Alto Precision AI is growing.
 - Certifications such as Cisco DevNet (evolving to CCNA/CCNP Automation) are critical for 2026.
 - Zero Trust Architecture (ZTA) expertise, supported by tools like Prisma and Duo, is increasingly required.
+
+--- Top 25 News Summary for 2026-12-16 21:51  ---
+
+AI agent swarm startup All Purpose raises $180M from prominent investors (Score: 4)
+- Summary: Artificial intelligence startup All Purpose Inc. today announced that it has secured $180 million in funding at a valuation exceeding $1 billion. The Wall Street Journal reported that the company raised the capital over three rounds. The most recent Series A …
+- Source: https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Kill Your Darlings: Your Network Edge Needs to Go (Score: 2)
+- Summary: Shows up in preview card
+- Source: https://taggart-tech.com/edge/
+- Date: 2026-12-15
+- Vendors: None
+- Topics: None
+
+3 musicians and a priest . . . (Score: 2)
+- Summary: On March 2nd, 1959, three musicians and a priest descended the steps of London’s St Paul’s Cathedral and posed together for a photo: To the far left of the image stood Dave Lambert the self-described oldest bebop singer in Jazz, whose musical career had begun…
+- Source: https://katedaviesdesigns.com/2026/12/13/3-musicians-and-a-priest/
+- Date: 2026-12-13
+- Vendors: None
+- Topics: None
+
+Bob Metcalfe Named Ethernet After a Debunked 1800s Physics Theory Because Nobody Else Was Using the Word (Score: 2)
+- Summary: The 3Com co-founder built a 2.94 Mbps Xerox PARC network on a dead scientific term, and the label outlived the shared-wire architecture it originally described.
+- Source: https://lockergnome.com/bob-metcalfe-named-ethernet-after-debunked-physics-theory/
+- Date: 2026-12-12
+- Vendors: None
+- Topics: None
+
+U.S. CISA adds JetBrains TeamCity, Fortinet, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog (Score: 2)
+- Summary: U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds JetBrains TeamCity, Fortinet, Microsoft Windows, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (C…
+- Source: https://securityaffairs.com/205223/hacking/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+- Date: 2026-12-11
+- Vendors: Palo Alto Networks, Microsoft
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+U.S. CISA adds JetBrains TeamCity, Fortinet, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog (Score: 2)
+- Summary: U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds JetBrains TeamCity, Fortinet, Microsoft Windows, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (C…
+- Source: https://securityaffairs.com/205223/uncategorized/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+- Date: 2026-12-11
+- Vendors: Palo Alto Networks, Microsoft
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Cabinet minister Stephen Kinnock facing calls to explain why details of wife's shares in tech giant given NHS contract were not published in register (Score: 2)
+- Summary: Stephen Kinnock, the Welsh Secretary, is married to former Danish prime minister Helle Thorning-Schmidt who owns shares in the US cybersecurity firm Palo Alto Networks.
+- Source: https://www.dailymail.com/news/article-16360637/Cabinet-minister-facing-calls-explain-details-wifes-shares-not-publicly-disclosed.html
+- Date: 2026-12-10
+- Vendors: Palo Alto Networks
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Fortinet, F5 and Palo Alto Networks confirm attacks on their products (Score: 2)
+- Summary: NemesIIS isn’t the only vulnerability attackers are exploiting this week: Fortinet, F5, and Palo Alto Networks have all confirmed in-the-wild attacks on their products. Fortinet has flagged exploitation of CVE-2026-147577 in FortiManager. F5 has warned that i…
+- Source: https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/
+- Date: 2026-12-10
+- Vendors: Palo Alto Networks
+- Topics: None
+
+Sanas wants to put its speech AI in your next phone call (Score: 2)
+- Summary: The speech AI company expects annual recurring revenue to reach about $105 million this year and is expanding its Palo Alto workforce as it pursues mobile network customers.
+- Source: https://biztoc.com/x/1a17fcad27a7897c
+- Date: 2026-12-09
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network (Score: 2)
+- Summary: At its AI and Autonomy event in Palo Alto today, Rivian unveiled the D2 — a purpose-built robotaxi version of its mid-sized R2 SUV. The new badge serves as both a nod to the Star Wars droid and a way to distinguish its autonomous fleet from consumer-owned veh…
+- Source: https://biztoc.com/x/713f75a8a2ac45b3
+- Date: 2026-12-09
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network (Score: 2)
+- Summary: At its AI and Autonomy event in Palo Alto today, Rivian unveiled the D2 — a purpose-built robotaxi version of its mid-sized R2 SUV. The new badge serves as both a nod to the Star Wars droid and a way to distinguish its autonomous fleet from consumer-owned veh…
+- Source: https://biztoc.com/x/841c8901a896fc90
+- Date: 2026-12-09
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network (Score: 2)
+- Summary: At its AI and Autonomy event in Palo Alto today, Rivian unveiled the D2 - a purpose-built robotaxi version of its mid-sized R2 SUV. The new badge serves as both a nod to the Star Wars droid and a way to distinguish its autonomous fleet from consumer-owned veh…
+- Source: https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv
+- Date: 2026-12-09
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+APPLE-SA-12-14-2026-8 visionOS 27.3 (Score: 0)
+- Summary: Posted by Apple Product Security via Fulldisclosure on Dec 15APPLE-SA-12-14-2026-8 visionOS 27.3
+
+visionOS 27.3 addresses the following issues.
+Information about the security content is also available at
+https://support.apple.com/150148.
+
+Apple maintains a Se…
+- Source: https://seclists.org/fulldisclosure/2026/Dec/31
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+APPLE-SA-12-14-2026-4 macOS Tahoe 26.7.4 (Score: 0)
+- Summary: Posted by Apple Product Security via Fulldisclosure on Dec 15APPLE-SA-12-14-2026-4 macOS Tahoe 26.7.4
+
+macOS Tahoe 26.7.4 addresses the following issues.
+Information about the security content is also available at
+https://support.apple.com/150144.
+
+Apple main…
+- Source: https://seclists.org/fulldisclosure/2026/Dec/28
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+APPLE-SA-12-14-2026-5 macOS Sequoia 15.8.4 (Score: 0)
+- Summary: Posted by Apple Product Security via Fulldisclosure on Dec 15APPLE-SA-12-14-2026-5 macOS Sequoia 15.8.4
+
+macOS Sequoia 15.8.4 addresses the following issues.
+Information about the security content is also available at
+https://support.apple.com/150145.
+
+Apple …
+- Source: https://seclists.org/fulldisclosure/2026/Dec/27
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+APPLE-SA-12-14-2026-3 macOS Golden Gate 27.3 (Score: 0)
+- Summary: Posted by Apple Product Security via Fulldisclosure on Dec 15APPLE-SA-12-14-2026-3 macOS Golden Gate 27.3
+
+macOS Golden Gate 27.3 addresses the following issues.
+Information about the security content is also available at
+https://support.apple.com/150143.
+
+Ap…
+- Source: https://seclists.org/fulldisclosure/2026/Dec/26
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+APPLE-SA-12-14-2026-2 iOS 26.7.4 and iPadOS 26.7.4 (Score: 0)
+- Summary: Posted by Apple Product Security via Fulldisclosure on Dec 15APPLE-SA-12-14-2026-2 iOS 26.7.4 and iPadOS 26.7.4
+
+iOS 26.7.4 and iPadOS 26.7.4 addresses the following issues.
+Information about the security content is also available at
+https://support.apple.com…
+- Source: https://seclists.org/fulldisclosure/2026/Dec/25
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+APPLE-SA-12-14-2026-1 iOS 27.3 and iPadOS 27.3 (Score: 0)
+- Summary: Posted by Apple Product Security via Fulldisclosure on Dec 15APPLE-SA-12-14-2026-1 iOS 27.3 and iPadOS 27.3
+
+iOS 27.3 and iPadOS 27.3 addresses the following issues.
+Information about the security content is also available at
+https://support.apple.com/150141.…
+- Source: https://seclists.org/fulldisclosure/2026/Dec/24
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+APPLE-SA-12-14-2026-2 iOS 26.7.4 and iPadOS 26.7.4 (Score: 0)
+- Summary: Posted by KC Chambers via Fulldisclosure on Dec 15﻿-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+APPLE-SA-12-14-2026-2 iOS 26.7.4 and iPadOS 26.7.4
+
+iOS 26.7.4 and iPadOS 26.7.4 addresses the following issues.
+Information about the security content is also…
+- Source: https://seclists.org/fulldisclosure/2026/Dec/21
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Exclusive: Aurascape raises $55 million Series B to do what cybersecurity giants can’t (Score: 0)
+- Summary: "We didn't try to build AI security features like 80 other startups did," CEO Moinul Khan told Fortune.
+- Source: https://fortune.com/2026/12/15/exclusive-aurascape-raises-55-million-series-b-to-do-what-cybersecurity-giants-cant/
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097) (Score: 0)
+- Summary: Attackers are looking for publicly-accessible Vite development server instances and exploiting a new(ish) vulnerability (CVE-2026-140097) to deploy implants and steal credentials, threat intelligence firm Lupovis warns. Actively xploited weeks before CISA’s w…
+- Source: https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Microsoft's NemesIIS nightmare deepens as ransomware crews pile in (Score: 0)
+- Summary: Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw
+- Source: https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408
+- Date: 2026-12-14
+- Vendors: Microsoft
+- Topics: None
+
+Why Air Canada is part of the team building Canada's high-speed train (Score: 0)
+- Summary: Getting on board with Alto flies in the face of decades of opposition from the country's flag carrier airline, according to an advocate and an aviation management expert. The company says its position has "evolved" along with its business model.
+- Source: https://www.cbc.ca/news/canada/ottawa/air-canada-cadence-consortium-high-speed-rail-9.7455747
+- Date: 2026-12-14
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Rivian Turned the R2 Into the D2, an Uber Robotaxi With No Glovebox and Self-Closing Doors (Score: 0)
+- Summary: Rivian unveiled its driverless Uber fleet vehicle in Palo Alto on December 9, 2026, targeting San Francisco and Miami launches in 2028 as part of a $1.25 billion autonomy partnership.
+- Source: https://lockergnome.com/rivian-d2-uber-robotaxi-no-glovebox-self-closing-doors/
+- Date: 2026-12-13
+- Vendors: Cisco
+- Topics: None
+
+TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off | TechCrunch (Score: 0)
+- Summary: Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
+- Source: https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/
+- Date: 2026-12-13
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+=== Changes in Network Engineering Job Skills and Certifications ===
+- Demand for skills in AI-augmented tools like Cisco AI Canvas and Palo Alto Precision AI is growing.
+- Certifications such as Cisco DevNet (evolving to CCNA/CCNP Automation) are critical for 2026.
+- Zero Trust Architecture (ZTA) expertise, supported by tools like Prisma and Duo, is increasingly required.
