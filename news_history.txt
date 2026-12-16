@@ -92640,3 +92640,186 @@ Bay Area is sending eight football teams to state bowl games. Here's how they ma
 - Demand for skills in AI-augmented tools like Cisco AI Canvas and Palo Alto Precision AI is growing.
 - Certifications such as Cisco DevNet (evolving to CCNA/CCNP Automation) are critical for 2026.
 - Zero Trust Architecture (ZTA) expertise, supported by tools like Prisma and Duo, is increasingly required.
+
+--- Top 25 News Summary for 2026-12-16 06:42  ---
+
+Kill Your Darlings: Your Network Edge Needs to Go (Score: 2)
+- Summary: Shows up in preview card
+- Source: https://taggart-tech.com/edge/
+- Date: 2026-12-15
+- Vendors: None
+- Topics: None
+
+3 musicians and a priest . . . (Score: 2)
+- Summary: On March 2nd, 1959, three musicians and a priest descended the steps of London’s St Paul’s Cathedral and posed together for a photo: To the far left of the image stood Dave Lambert the self-described oldest bebop singer in Jazz, whose musical career had begun…
+- Source: https://katedaviesdesigns.com/2026/12/13/3-musicians-and-a-priest/
+- Date: 2026-12-13
+- Vendors: None
+- Topics: None
+
+Bob Metcalfe Named Ethernet After a Debunked 1800s Physics Theory Because Nobody Else Was Using the Word (Score: 2)
+- Summary: The 3Com co-founder built a 2.94 Mbps Xerox PARC network on a dead scientific term, and the label outlived the shared-wire architecture it originally described.
+- Source: https://lockergnome.com/bob-metcalfe-named-ethernet-after-debunked-physics-theory/
+- Date: 2026-12-12
+- Vendors: None
+- Topics: None
+
+U.S. CISA adds JetBrains TeamCity, Fortinet, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog (Score: 2)
+- Summary: U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds JetBrains TeamCity, Fortinet, Microsoft Windows, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (C…
+- Source: https://securityaffairs.com/205223/hacking/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+- Date: 2026-12-11
+- Vendors: Palo Alto Networks, Microsoft
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+U.S. CISA adds JetBrains TeamCity, Fortinet, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog (Score: 2)
+- Summary: U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds JetBrains TeamCity, Fortinet, Microsoft Windows, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (C…
+- Source: https://securityaffairs.com/205223/uncategorized/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+- Date: 2026-12-11
+- Vendors: Palo Alto Networks, Microsoft
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Cabinet minister Stephen Kinnock facing calls to explain why details of wife's shares in tech giant given NHS contract were not published in register (Score: 2)
+- Summary: Stephen Kinnock, the Welsh Secretary, is married to former Danish prime minister Helle Thorning-Schmidt who owns shares in the US cybersecurity firm Palo Alto Networks.
+- Source: https://www.dailymail.com/news/article-16360637/Cabinet-minister-facing-calls-explain-details-wifes-shares-not-publicly-disclosed.html
+- Date: 2026-12-10
+- Vendors: Palo Alto Networks
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Fortinet, F5 and Palo Alto Networks confirm attacks on their products (Score: 2)
+- Summary: NemesIIS isn’t the only vulnerability attackers are exploiting this week: Fortinet, F5, and Palo Alto Networks have all confirmed in-the-wild attacks on their products. Fortinet has flagged exploitation of CVE-2026-147577 in FortiManager. F5 has warned that i…
+- Source: https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/
+- Date: 2026-12-10
+- Vendors: Palo Alto Networks
+- Topics: None
+
+Sanas wants to put its speech AI in your next phone call (Score: 2)
+- Summary: The speech AI company expects annual recurring revenue to reach about $105 million this year and is expanding its Palo Alto workforce as it pursues mobile network customers.
+- Source: https://biztoc.com/x/1a17fcad27a7897c
+- Date: 2026-12-09
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network (Score: 2)
+- Summary: At its AI and Autonomy event in Palo Alto today, Rivian unveiled the D2 — a purpose-built robotaxi version of its mid-sized R2 SUV. The new badge serves as both a nod to the Star Wars droid and a way to distinguish its autonomous fleet from consumer-owned veh…
+- Source: https://biztoc.com/x/713f75a8a2ac45b3
+- Date: 2026-12-09
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network (Score: 2)
+- Summary: At its AI and Autonomy event in Palo Alto today, Rivian unveiled the D2 — a purpose-built robotaxi version of its mid-sized R2 SUV. The new badge serves as both a nod to the Star Wars droid and a way to distinguish its autonomous fleet from consumer-owned veh…
+- Source: https://biztoc.com/x/841c8901a896fc90
+- Date: 2026-12-09
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network (Score: 2)
+- Summary: At its AI and Autonomy event in Palo Alto today, Rivian unveiled the D2 - a purpose-built robotaxi version of its mid-sized R2 SUV. The new badge serves as both a nod to the Star Wars droid and a way to distinguish its autonomous fleet from consumer-owned veh…
+- Source: https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv
+- Date: 2026-12-09
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Cybersecurity M&A Roundup: 31 Deals Announced in November 2026 (Score: 2)
+- Summary: CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals.
+The post Cybersecurity M&A Roundup: 31 Deals Announced in November 2026 appeared first on SecurityWeek.
+- Source: https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/
+- Date: 2026-12-08
+- Vendors: Palo Alto Networks, IBM
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Microsoft's NemesIIS nightmare deepens as ransomware crews pile in (Score: 0)
+- Summary: Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw
+- Source: https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408
+- Date: 2026-12-14
+- Vendors: Microsoft
+- Topics: None
+
+Why Air Canada is part of the team building Canada's high-speed train (Score: 0)
+- Summary: Getting on board with Alto flies in the face of decades of opposition from the country's flag carrier airline, according to an advocate and an aviation management expert. The company says its position has "evolved" along with its business model.
+- Source: https://www.cbc.ca/news/canada/ottawa/air-canada-cadence-consortium-high-speed-rail-9.7455747
+- Date: 2026-12-14
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Rivian Turned the R2 Into the D2, an Uber Robotaxi With No Glovebox and Self-Closing Doors (Score: 0)
+- Summary: Rivian unveiled its driverless Uber fleet vehicle in Palo Alto on December 9, 2026, targeting San Francisco and Miami launches in 2028 as part of a $1.25 billion autonomy partnership.
+- Source: https://lockergnome.com/rivian-d2-uber-robotaxi-no-glovebox-self-closing-doors/
+- Date: 2026-12-13
+- Vendors: Cisco
+- Topics: None
+
+TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off | TechCrunch (Score: 0)
+- Summary: Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
+- Source: https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/
+- Date: 2026-12-13
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+U.S. CISA adds Vite flaw to its Known Exploited Vulnerabilities catalog (Score: 0)
+- Summary: U.S. CISA adds Vite vulnerability CVE-2026-140097 to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a Vite flaw, tracked as CVE-2026-140097 (CVSS score of 9.1), to its Known Exploited Vulner…
+- Source: https://securityaffairs.com/205403/security/u-s-cisa-adds-vite-flaw-to-its-known-exploited-vulnerabilities-catalog.html
+- Date: 2026-12-13
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Security Affairs newsletter Round 608 by Pierluigi Paganini – INTERNATIONAL EDITION (Score: 0)
+- Summary: A new round of the weekly Security Affairs newsletter has arrived! Every week, the best security articles from Security Affairs are free in your email box. Enjoy a new round of the weekly SecurityAffairs newsletter, including international press. Anthropic wa…
+- Source: https://securityaffairs.com/205392/security/security-affairs-newsletter-round-608-by-pierluigi-paganini-international-edition.html
+- Date: 2026-12-13
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached (Score: 0)
+- Summary: Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Most risky AI agent behavior needs no attacker Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they…
+- Source: https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/
+- Date: 2026-12-13
+- Vendors: Microsoft
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+This Week In Security: Shaky Curves, NemesIIS, HashiCorp Keys, Malicious Slicers (Score: 0)
+- Summary: Last week we ended with the NSA telling National Security Systems to move to post-quantum cryptography immediately, citing discoveries disclosed by unnamed “frontier SI companies,” and [Filippo Valsorda] reading between …read more
+- Source: https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/
+- Date: 2026-12-11
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+tunnelholder 0.2.1 (Score: 0)
+- Summary: Command-line tool to reach servers behind Cisco AnyConnect, Palo Alto GlobalProtect or Tailscale over SSH from a Mac or Linux workstation, with the VPNs running on a Linux holder.
+- Source: https://pypi.org/project/tunnelholder/0.2.1/
+- Date: 2026-12-11
+- Vendors: Cisco
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+tunnelholder 0.2.0 (Score: 0)
+- Summary: Command-line tool to reach servers behind Cisco AnyConnect, Palo Alto GlobalProtect or Tailscale over SSH from a Mac or Linux workstation, with the VPNs running on a Linux holder.
+- Source: https://pypi.org/project/tunnelholder/0.2.0/
+- Date: 2026-12-11
+- Vendors: Cisco
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Microsoft Rushes Emergency Patch for Actively Exploited IIS Flaw as NemesIIS Attacks Hit Thousands of Servers (Score: 0)
+- Summary: Microsoft has released an emergency update for an actively exploited IIS vulnerability, urging organisations to prioritise internet-facing servers and check for exposed machine keys or sensitive data.
+- Source: https://www.ibtimes.com.au/microsoft-emergency-iis-security-update-active-exploitation-1880287
+- Date: 2026-12-11
+- Vendors: Microsoft
+- Topics: None
+
+Highlights from Fortune Brainstorm AI San Francisco (Score: 0)
+- Summary: Cyber concerns were a major theme of the conference, but so too was AI's impact on knowledge work.
+- Source: https://fortune.com/2026/12/10/highlights-from-fortune-brainstorm-ai-san-francisco-2/
+- Date: 2026-12-11
+- Vendors: Cisco
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Brunello Cucinelli on Rodeo Drive Flagship, Hollywood Friends (Score: 0)
+- Summary: Brunello Cucinelli marks the relocation of his Rodeo Drive flagship and discussed the Italian luxury house's growing success in the U.S. market.
+- Source: https://wwd.com/business-news/retail/brunello-cucinelli-rodeo-drive-flagship-hollywood-friends-1239486766/
+- Date: 2026-12-10
+- Vendors: None
+- Topics: None
+
+=== Changes in Network Engineering Job Skills and Certifications ===
+- Demand for skills in AI-augmented tools like Cisco AI Canvas and Palo Alto Precision AI is growing.
+- Certifications such as Cisco DevNet (evolving to CCNA/CCNP Automation) are critical for 2026.
+- Zero Trust Architecture (ZTA) expertise, supported by tools like Prisma and Duo, is increasingly required.
