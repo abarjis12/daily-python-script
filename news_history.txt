@@ -93263,3 +93263,223 @@ TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off | TechCr
 - Demand for skills in AI-augmented tools like Cisco AI Canvas and Palo Alto Precision AI is growing.
 - Certifications such as Cisco DevNet (evolving to CCNA/CCNP Automation) are critical for 2026.
 - Zero Trust Architecture (ZTA) expertise, supported by tools like Prisma and Duo, is increasingly required.
+
+--- Top 25 News Summary for 2026-12-18 18:14  ---
+
+Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models (Score: 4)
+- Summary: Google LLC today launched Gemini Titanium, an artificial intelligence model built for cybersecurity work that is being offered only to vetted partners, alongside two new voice models in its Gemini Live range. Titanium is aimed at security teams up against hac…
+- Source: https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/
+- Date: 2026-12-16
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Google Debuts Gemini Model to Counter AI-Powered Cyberattacks (Score: 4)
+- Summary: Google has introduced Gemini Titanium, an artificial intelligence designed to defend against AI-powered cyberattacks. “As attackers begin using agents to automate cyberattacks, standard defense is no longer enough,” the tech giant wrote in its announcement We…
+- Source: https://www.pymnts.com/news/artificial-intelligence/2026/google-debuts-gemini-model-to-counter-ai-powered-cyberattacks/
+- Date: 2026-12-16
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+AI agent swarm startup All Purpose raises $180M from prominent investors (Score: 4)
+- Summary: Artificial intelligence startup All Purpose Inc. today announced that it has secured $180 million in funding at a valuation exceeding $1 billion. The Wall Street Journal reported that the company raised the capital over three rounds. The most recent Series A …
+- Source: https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+APT and financial attacks on industrial organizations in Q3 2026 (Score: 2)
+- Summary: The stories of leveraging AI to automate various aspects of attacks and discovering the once-notorious “super-rootkit” and a previously unknown backdoor that had operated in tandem within the victim's network for approximately 13 years
+- Source: https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q3-2026/
+- Date: 2026-12-17
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Kill Your Darlings: Your Network Edge Needs to Go (Score: 2)
+- Summary: Shows up in preview card
+- Source: https://taggart-tech.com/edge/
+- Date: 2026-12-15
+- Vendors: None
+- Topics: None
+
+3 musicians and a priest . . . (Score: 2)
+- Summary: On March 2nd, 1959, three musicians and a priest descended the steps of London’s St Paul’s Cathedral and posed together for a photo: To the far left of the image stood Dave Lambert the self-described oldest bebop singer in Jazz, whose musical career had begun…
+- Source: https://katedaviesdesigns.com/2026/12/13/3-musicians-and-a-priest/
+- Date: 2026-12-13
+- Vendors: None
+- Topics: None
+
+Bob Metcalfe Named Ethernet After a Debunked 1800s Physics Theory Because Nobody Else Was Using the Word (Score: 2)
+- Summary: The 3Com co-founder built a 2.94 Mbps Xerox PARC network on a dead scientific term, and the label outlived the shared-wire architecture it originally described.
+- Source: https://lockergnome.com/bob-metcalfe-named-ethernet-after-debunked-physics-theory/
+- Date: 2026-12-12
+- Vendors: None
+- Topics: None
+
+U.S. CISA adds JetBrains TeamCity, Fortinet, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog (Score: 2)
+- Summary: U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds JetBrains TeamCity, Fortinet, Microsoft Windows, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (C…
+- Source: https://securityaffairs.com/205223/hacking/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+- Date: 2026-12-11
+- Vendors: Palo Alto Networks, Microsoft
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+U.S. CISA adds JetBrains TeamCity, Fortinet, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog (Score: 2)
+- Summary: U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds JetBrains TeamCity, Fortinet, Microsoft Windows, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (C…
+- Source: https://securityaffairs.com/205223/uncategorized/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+- Date: 2026-12-11
+- Vendors: Palo Alto Networks, Microsoft
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Restricted MHC-II membrane localization in Mycobacterium tuberculosis-infected M2-like macrophages limits CD4+ T cell activation (Score: 0)
+- Summary: Author summary Tuberculosis is caused by Mycobacterium tuberculosis (Mtb), a bacterium that survives within macrophages, immune cells that should both contain microbes and activate CD4 + T cells to control infection. We recently discovered that M2-like macrop…
+- Source: https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014858
+- Date: 2026-12-17
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Google opens its new zero-day hunting AI to vetted defenders only (Score: 0)
+- Summary: Researchers reported more than 100 zero-days after 48 hours of testing Gemini Titanium, Google’s new cyber defense model for vetted partners. Raluca Ada Popa, a distinguished research scientist at Google DeepMind, wrote that the restricted access is meant “to…
+- Source: https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/
+- Date: 2026-12-17
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Iconic motorcycle brand loses another NorCal outpost as automated driving booms in the Bay (Score: 0)
+- Summary: The dealership announced the closure in a Dec. 8 Facebook post, telling customers that "the end of the road is here" as it prepared to wind down operations with a five-day liquidation sale.
+- Source: https://nypost.com/2026/12/16/business/another-bay-area-harley-davidson-dealership-closes-after-26-years/
+- Date: 2026-12-16
+- Vendors: None
+- Topics: None
+
+Cyberattack attribution has a consistency problem (Score: 0)
+- Summary: Companies that investigate who is behind cyberattacks have settled on similar rules for weighing evidence, while their labels, scoring methods and frameworks still differ enough to make one vendor’s attribution hard to line up with another’s, according to a j…
+- Source: https://www.helpnetsecurity.com/2026/12/16/cyber-threat-alliance-report-cyber-threat-attribution/
+- Date: 2026-12-16
+- Vendors: None
+- Topics: None
+
+In 2016, Mark Zuckerberg's wife Priscilla Chan founded a school that joined a list of efforts by America's richest, dating back to Andrew Carnegie, to 'enter' American classrooms (Score: 0)
+- Summary: After nearly a decade, the East Palo Alto school founded by Mark Zuckerberg and Priscilla Chan has closed. Its model combined classroom instruction with dental care, developmental screenings and parent coaching. Although the Chan Zuckerberg Initiative contrib…
+- Source: https://timesofindia.indiatimes.com/technology/tech-news/in-2016-mark-zuckerbergs-wife-priscilla-chan-founded-a-school-that-joined-a-list-of-efforts-by-americas-richest-dating-back-to-andrew-carnegie-to-enter-american-classrooms/articleshow/136776843.cms
+- Date: 2026-12-16
+- Vendors: None
+- Topics: None
+
+APPLE-SA-12-14-2026-8 visionOS 27.3 (Score: 0)
+- Summary: Posted by Apple Product Security via Fulldisclosure on Dec 15APPLE-SA-12-14-2026-8 visionOS 27.3
+
+visionOS 27.3 addresses the following issues.
+Information about the security content is also available at
+https://support.apple.com/150148.
+
+Apple maintains a Se…
+- Source: https://seclists.org/fulldisclosure/2026/Dec/31
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+APPLE-SA-12-14-2026-4 macOS Tahoe 26.7.4 (Score: 0)
+- Summary: Posted by Apple Product Security via Fulldisclosure on Dec 15APPLE-SA-12-14-2026-4 macOS Tahoe 26.7.4
+
+macOS Tahoe 26.7.4 addresses the following issues.
+Information about the security content is also available at
+https://support.apple.com/150144.
+
+Apple main…
+- Source: https://seclists.org/fulldisclosure/2026/Dec/28
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+APPLE-SA-12-14-2026-5 macOS Sequoia 15.8.4 (Score: 0)
+- Summary: Posted by Apple Product Security via Fulldisclosure on Dec 15APPLE-SA-12-14-2026-5 macOS Sequoia 15.8.4
+
+macOS Sequoia 15.8.4 addresses the following issues.
+Information about the security content is also available at
+https://support.apple.com/150145.
+
+Apple …
+- Source: https://seclists.org/fulldisclosure/2026/Dec/27
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+APPLE-SA-12-14-2026-3 macOS Golden Gate 27.3 (Score: 0)
+- Summary: Posted by Apple Product Security via Fulldisclosure on Dec 15APPLE-SA-12-14-2026-3 macOS Golden Gate 27.3
+
+macOS Golden Gate 27.3 addresses the following issues.
+Information about the security content is also available at
+https://support.apple.com/150143.
+
+Ap…
+- Source: https://seclists.org/fulldisclosure/2026/Dec/26
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+APPLE-SA-12-14-2026-2 iOS 26.7.4 and iPadOS 26.7.4 (Score: 0)
+- Summary: Posted by Apple Product Security via Fulldisclosure on Dec 15APPLE-SA-12-14-2026-2 iOS 26.7.4 and iPadOS 26.7.4
+
+iOS 26.7.4 and iPadOS 26.7.4 addresses the following issues.
+Information about the security content is also available at
+https://support.apple.com…
+- Source: https://seclists.org/fulldisclosure/2026/Dec/25
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+APPLE-SA-12-14-2026-1 iOS 27.3 and iPadOS 27.3 (Score: 0)
+- Summary: Posted by Apple Product Security via Fulldisclosure on Dec 15APPLE-SA-12-14-2026-1 iOS 27.3 and iPadOS 27.3
+
+iOS 27.3 and iPadOS 27.3 addresses the following issues.
+Information about the security content is also available at
+https://support.apple.com/150141.…
+- Source: https://seclists.org/fulldisclosure/2026/Dec/24
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+APPLE-SA-12-14-2026-2 iOS 26.7.4 and iPadOS 26.7.4 (Score: 0)
+- Summary: Posted by KC Chambers via Fulldisclosure on Dec 15﻿-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+APPLE-SA-12-14-2026-2 iOS 26.7.4 and iPadOS 26.7.4
+
+iOS 26.7.4 and iPadOS 26.7.4 addresses the following issues.
+Information about the security content is also…
+- Source: https://seclists.org/fulldisclosure/2026/Dec/21
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Exclusive: Aurascape raises $55 million Series B to do what cybersecurity giants can’t (Score: 0)
+- Summary: "We didn't try to build AI security features like 80 other startups did," CEO Moinul Khan told Fortune.
+- Source: https://fortune.com/2026/12/15/exclusive-aurascape-raises-55-million-series-b-to-do-what-cybersecurity-giants-cant/
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097) (Score: 0)
+- Summary: Attackers are looking for publicly-accessible Vite development server instances and exploiting a new(ish) vulnerability (CVE-2026-140097) to deploy implants and steal credentials, threat intelligence firm Lupovis warns. Actively xploited weeks before CISA’s w…
+- Source: https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Microsoft's NemesIIS nightmare deepens as ransomware crews pile in (Score: 0)
+- Summary: Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw
+- Source: https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408
+- Date: 2026-12-14
+- Vendors: Microsoft
+- Topics: None
+
+Why Air Canada is part of the team building Canada's high-speed train (Score: 0)
+- Summary: Getting on board with Alto flies in the face of decades of opposition from the country's flag carrier airline, according to an advocate and an aviation management expert. The company says its position has "evolved" along with its business model.
+- Source: https://www.cbc.ca/news/canada/ottawa/air-canada-cadence-consortium-high-speed-rail-9.7455747
+- Date: 2026-12-14
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+=== Changes in Network Engineering Job Skills and Certifications ===
+- Demand for skills in AI-augmented tools like Cisco AI Canvas and Palo Alto Precision AI is growing.
+- Certifications such as Cisco DevNet (evolving to CCNA/CCNP Automation) are critical for 2026.
+- Zero Trust Architecture (ZTA) expertise, supported by tools like Prisma and Duo, is increasingly required.
