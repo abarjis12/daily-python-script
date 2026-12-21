@@ -93865,3 +93865,185 @@ In 2016, Mark Zuckerberg's wife Priscilla Chan founded a school that joined a li
 - Demand for skills in AI-augmented tools like Cisco AI Canvas and Palo Alto Precision AI is growing.
 - Certifications such as Cisco DevNet (evolving to CCNA/CCNP Automation) are critical for 2026.
 - Zero Trust Architecture (ZTA) expertise, supported by tools like Prisma and Duo, is increasingly required.
+
+--- Top 25 News Summary for 2026-12-21 21:46  ---
+
+RSA encryption armageddon? Nobody broke the lock. They dented the spare (Score: 4)
+- Summary: A rumor said artificial intelligence cracked RSA encryption. It didn’t. What took the dent was the replacement, and the dent was reported to one government first. Meanwhile, every lock on the internet gets changed this decade, and most buyers are asking the l…
+- Source: https://siliconangle.com/2026/12/20/rsa-encryption-armageddon-nobody-broke-the-lock-they-dented-the-spare/
+- Date: 2026-12-20
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models (Score: 4)
+- Summary: Google LLC today launched Gemini Titanium, an artificial intelligence model built for cybersecurity work that is being offered only to vetted partners, alongside two new voice models in its Gemini Live range. Titanium is aimed at security teams up against hac…
+- Source: https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/
+- Date: 2026-12-16
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Google Debuts Gemini Model to Counter AI-Powered Cyberattacks (Score: 4)
+- Summary: Google has introduced Gemini Titanium, an artificial intelligence designed to defend against AI-powered cyberattacks. “As attackers begin using agents to automate cyberattacks, standard defense is no longer enough,” the tech giant wrote in its announcement We…
+- Source: https://www.pymnts.com/news/artificial-intelligence/2026/google-debuts-gemini-model-to-counter-ai-powered-cyberattacks/
+- Date: 2026-12-16
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+AI agent swarm startup All Purpose raises $180M from prominent investors (Score: 4)
+- Summary: Artificial intelligence startup All Purpose Inc. today announced that it has secured $180 million in funding at a valuation exceeding $1 billion. The Wall Street Journal reported that the company raised the capital over three rounds. The most recent Series A …
+- Source: https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/
+- Date: 2026-12-15
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+This was the beginning of a triage operation (Score: 2)
+- Summary: Tesla’s network of service centers was built to handle a smaller market, Jon McNeill explains (in The Algorithm), and backlogs were growing at an alarming pace, with US customers waiting up to thirty days for simple repairs: To handle our growing customer bas…
+- Source: https://www.isegoria.net/2026/12/this-was-the-beginning-of-a-triage-operation/
+- Date: 2026-12-19
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+A10 Networks Rallies 9% as Shares Climb Well Above the Price of Its Recent Stock Offerings to Investors (Score: 2)
+- Summary: A10 Networks shares rose 9% to $44.17, extending gains after two December stock offerings, as cybersecurity stocks rallied and investors assessed the company's growth and valuation.
+- Source: https://www.ibtimes.com.au/a10-networks-shares-rise-after-stock-offering-1880954
+- Date: 2026-12-18
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+APT and financial attacks on industrial organizations in Q3 2026 (Score: 2)
+- Summary: The stories of leveraging AI to automate various aspects of attacks and discovering the once-notorious “super-rootkit” and a previously unknown backdoor that had operated in tandem within the victim's network for approximately 13 years
+- Source: https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q3-2026/
+- Date: 2026-12-17
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Kill Your Darlings: Your Network Edge Needs to Go (Score: 2)
+- Summary: Shows up in preview card
+- Source: https://taggart-tech.com/edge/
+- Date: 2026-12-15
+- Vendors: None
+- Topics: None
+
+open-data-bz-meteo 1.0.1 (Score: 0)
+- Summary: Python API client for the open meteo data V1 service, provided by Provincia autonoma di Bolzano - Informatica Alto Adige SPA.
+- Source: https://pypi.org/project/open-data-bz-meteo/1.0.1/
+- Date: 2026-12-20
+- Vendors: None
+- Topics: None
+
+Security Affairs newsletter Round 609 by Pierluigi Paganini – INTERNATIONAL EDITION (Score: 0)
+- Summary: A new round of the weekly Security Affairs newsletter has arrived! Every week, the best security articles from Security Affairs are free in your email box. Enjoy a new round of the weekly SecurityAffairs newsletter, including international press. Internationa…
+- Source: https://securityaffairs.com/206013/security/security-affairs-newsletter-round-609-by-pierluigi-paganini-international-edition.html
+- Date: 2026-12-20
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+tunnelholder 0.4.1 (Score: 0)
+- Summary: SSH from your Mac or Linux computer to machines on a Tailscale tailnet or behind Cisco AnyConnect, Palo Alto GlobalProtect or OpenVPN, several at once, without putting your computer on those VPNs. The tunnels run on a Linux holder (a Lima VM, a server you rea…
+- Source: https://pypi.org/project/tunnelholder/0.4.1/
+- Date: 2026-12-20
+- Vendors: Cisco
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+EXCLUSIVE: Mark Zuckerberg Trolled After Welcoming Fourth Child — 'Only You Can Afford That Now' (Score: 0)
+- Summary: Mark Zuckerberg faced online trolling after welcoming his fourth child.
+- Source: https://radaronline.com/p/mark-zuckerberg-trolled-welcoming-fourth-child/
+- Date: 2026-12-19
+- Vendors: None
+- Topics: None
+
+President's diplomacy opens way to bolster cyber resilience: minister (Score: 0)
+- Summary: Communication and Digital Affairs Minister Meutya Hafid affirmed that strategic agreements secured during President Prabowo Subianto's recent working ...
+- Source: https://en.antaranews.com/news/450710/presidents-diplomacy-opens-way-to-bolster-cyber-resilience-minister
+- Date: 2026-12-19
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Seven security projects for defenders to start now (Score: 0)
+- Summary: Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks. In the first post (opens in new tab) in our series Giving defenders the advantage, we covered six s…
+- Source: https://claude.com/resources/articles/seven-security-projects-defenders-start-now
+- Date: 2026-12-19
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+panel-deckgl added to PyPI (Score: 0)
+- Summary: Interactive Deck.gl and PyDeck geospatial visualization pane for Panel.
+- Source: https://pypi.org/project/panel-deckgl/
+- Date: 2026-12-18
+- Vendors: None
+- Topics: None
+
+CrowdStrike Stock Gains Nearly 9% as Wall Street Bets on AI Security Spending Ahead of Zscaler Megadeal (Score: 0)
+- Summary: CrowdStrike shares climbed nearly 9% after Wells Fargo raised its price target and highlighted cybersecurity growth, while investors weighed the company's AI strategy and proposed Zscaler acquisition.
+- Source: https://www.ibtimes.com.au/crowdstrike-shares-rise-wells-fargo-cybersecurity-growth-1880952
+- Date: 2026-12-18
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Zscaler Stock Rises Nearly 9% as Wells Fargo Hikes Target While CrowdStrike's Takeover Deal Hangs Over Shares (Score: 0)
+- Summary: Zscaler shares rose nearly 9% after Wells Fargo raised its price target, while investors assessed the company's proposed $43.9 billion all-stock acquisition by CrowdStrike and regulatory risks.
+- Source: https://www.ibtimes.com.au/zscaler-shares-rise-wells-fargo-crowdstrike-deal-1880948
+- Date: 2026-12-18
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Fortinet Shares Jump Nearly 9% Even Though Wells Fargo Keeps a Bearish Rating After Raising Its Price Target (Score: 0)
+- Summary: Fortinet shares rose nearly 9% as cybersecurity stocks rallied, despite Wells Fargo retaining an Underweight rating and setting a price target well below the company's market price.
+- Source: https://www.ibtimes.com.au/fortinet-shares-rise-wells-fargo-bearish-target-1880950
+- Date: 2026-12-18
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Upwind positions itself for the next phase of AI security as the market consolidates (Score: 0)
+- Summary: The proposed acquisitions of Zenity and Noma are raising an important question for CISOs: As AI security becomes a priority for enterprises, which platforms can keep pace with the technology’s rapid development? While established technology companies are acqu…
+- Source: https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/
+- Date: 2026-12-18
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching' (Score: 0)
+- Summary: SPONSORED EXPLAINER: Closing the dual exposure window
+- Source: https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061
+- Date: 2026-12-18
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Secure hybrid clouds and AI workloads with next-gen software firewalls (Score: 0)
+- Summary: SPONSORED EXPLAINER: More threats, unified protection
+- Source: https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072
+- Date: 2026-12-18
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Inception joins the ARTEX hacking party (Score: 0)
+- Summary: Unit 42 spotted the extortionists using the AI framework to target orgs
+- Source: https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534
+- Date: 2026-12-17
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Rivian thinks it can shrink Tesla’s self-driving lead — here’s how (Score: 0)
+- Summary: Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out, I wasn't t…
+- Source: https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day
+- Date: 2026-12-17
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Restricted MHC-II membrane localization in Mycobacterium tuberculosis-infected M2-like macrophages limits CD4+ T cell activation (Score: 0)
+- Summary: Author summary Tuberculosis is caused by Mycobacterium tuberculosis (Mtb), a bacterium that survives within macrophages, immune cells that should both contain microbes and activate CD4 + T cells to control infection. We recently discovered that M2-like macrop…
+- Source: https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014858
+- Date: 2026-12-17
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Google opens its new zero-day hunting AI to vetted defenders only (Score: 0)
+- Summary: Researchers reported more than 100 zero-days after 48 hours of testing Gemini Titanium, Google’s new cyber defense model for vetted partners. Raluca Ada Popa, a distinguished research scientist at Google DeepMind, wrote that the restricted access is meant “to…
+- Source: https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/
+- Date: 2026-12-17
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+=== Changes in Network Engineering Job Skills and Certifications ===
+- Demand for skills in AI-augmented tools like Cisco AI Canvas and Palo Alto Precision AI is growing.
+- Certifications such as Cisco DevNet (evolving to CCNA/CCNP Automation) are critical for 2026.
+- Zero Trust Architecture (ZTA) expertise, supported by tools like Prisma and Duo, is increasingly required.
