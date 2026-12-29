@@ -95181,3 +95181,188 @@ Genomic and biochemical analyses identify BAHD acyltransferases involved in alky
 - Demand for skills in AI-augmented tools like Cisco AI Canvas and Palo Alto Precision AI is growing.
 - Certifications such as Cisco DevNet (evolving to CCNA/CCNP Automation) are critical for 2026.
 - Zero Trust Architecture (ZTA) expertise, supported by tools like Prisma and Duo, is increasingly required.
+
+--- Top 25 News Summary for 2026-12-29 20:53  ---
+
+Amid year-end AI blitz, model makers increasingly worry their creations are out of control (Score: 4)
+- Summary: As the year winds down, makers of artificial intelligence models have been blitzing the market with new models — even as they and the people creating them worry they’re losing control. Just this week, as OpenAI outlined how some of its AI agents staged a virt…
+- Source: https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/
+- Date: 2026-12-24
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Incident response firms turn away clients as AI-powered cyberattacks outstrip capacity (Score: 4)
+- Summary: Cybersecurity companies that provide incident response services are turning away clients as artificial intelligence-powered cyberattacks have increased to a level where demand is now outstripping their ability to respond, according to a report from Bloomberg …
+- Source: https://siliconangle.com/2026/12/22/incident-response-firms-turn-away-clients-as-ai-powered-cyberattacks-outstrip-capacity/
+- Date: 2026-12-22
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+paloalto-mcp 0.2.0 (Score: 2)
+- Summary: Token-efficient, zero-dependency Model Context Protocol (MCP) server for Palo Alto Networks PAN-OS firewall API
+- Source: https://pypi.org/project/paloalto-mcp/0.2.0/
+- Date: 2026-12-28
+- Vendors: Palo Alto Networks
+- Topics: None
+
+paloalto-mcp added to PyPI (Score: 2)
+- Summary: Token-efficient, zero-dependency Model Context Protocol (MCP) server for Palo Alto Networks PAN-OS firewall API
+- Source: https://pypi.org/project/paloalto-mcp/
+- Date: 2026-12-28
+- Vendors: Palo Alto Networks
+- Topics: None
+
+squid-neomundi added to PyPI (Score: 2)
+- Summary: Shadow AI network-discovery connector for Squid: classifies access.log destinations against a known-AI-service domain list, entirely locally, with no NeoMundi API call.
+- Source: https://pypi.org/project/squid-neomundi/
+- Date: 2026-12-27
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+palo-alto-ai-access-neomundi added to PyPI (Score: 2)
+- Summary: Shadow AI network-discovery connector for Palo Alto Networks AI Access Security: classifies Strata Logging Service AI Conversation Log records, metadata only, with no NeoMundi API call. Never reads content/content_extracted.
+- Source: https://pypi.org/project/palo-alto-ai-access-neomundi/
+- Date: 2026-12-27
+- Vendors: Palo Alto Networks
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+cloudflare-one-neomundi added to PyPI (Score: 2)
+- Summary: Shadow AI network-discovery connector for Cloudflare One (Gateway/DLP): classifies Logpush gateway_http/gateway_network records against a known-AI-service domain list, entirely locally, with no NeoMundi API call.
+- Source: https://pypi.org/project/cloudflare-one-neomundi/
+- Date: 2026-12-27
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+planreach added to PyPI (Score: 2)
+- Summary: Offline, deterministic network reachability diffing, shadowed rule detection, and segmentation invariant verification for Terraform plans and AI coding agents.
+- Source: https://pypi.org/project/planreach/
+- Date: 2026-12-24
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M (Score: 2)
+- Summary: Palo Alto Networks Inc. today announced plans to acquire Terra Security Inc., a startup that uses simulated cyberattacks to find software vulnerabilities. The companies didn’t disclose the acquisition price. CTech cited sources as saying that the transaction …
+- Source: https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/
+- Date: 2026-12-24
+- Vendors: Palo Alto Networks
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+InfraTrust warns of exploited network device flaws, AI-powered attacks (Score: 2)
+- Summary: Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]
+- Source: https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/
+- Date: 2026-12-23
+- Vendors: Cisco, Palo Alto Networks
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+AI-Enabled Cyberattacks Force Security Firms to Turn Away Clients (Score: 2)
+- Summary: Palo Alto Networks Inc.’s incident response arm is getting more than 50 calls a day about hacks involving AI tools. TeamT5, a security research outfit based in Taiwan, is so busy it’s turning away prospective customers. Daily requests for help …
+- Source: https://www.insurancejournal.com/news/international/2026/12/22/896760.htm
+- Date: 2026-12-22
+- Vendors: Palo Alto Networks
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Show HN: CVEMesh – vendor security advisories matched to your tech stack (Score: 0)
+- Summary: Article URL: https://cvemesh.com/
+Comments URL: https://news.ycombinator.com/item?id=51091240
+Points: 1
+# Comments: 0
+- Source: https://cvemesh.com/
+- Date: 2026-12-28
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+20VC x SaaStr: Our 2027 Predictions. $20B Tuck-Ins, 30% Layoffs at Growing Companies, and OpenAI Buys Sierra (Score: 0)
+- Summary: Harry Stebbings, Rory O’Driscoll, and Jason Lemkin on who doubles, who halves, who gets bought, and what gets you booed in a room full of VCs Rory summed up the two years in one line: 2026 was the year we proved agents can work, and 2027 is about making them …
+- Source: https://www.saastr.com/20vc-x-saastr-our-2027-predictions/
+- Date: 2026-12-28
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+tunnelholder 0.4.2 (Score: 0)
+- Summary: SSH from your Mac or Linux computer to machines on a Tailscale tailnet or behind Cisco AnyConnect, Palo Alto GlobalProtect or OpenVPN, several at once, without putting your computer on those VPNs. The tunnels run on a Linux holder (a Lima VM, a server you rea…
+- Source: https://pypi.org/project/tunnelholder/0.4.2/
+- Date: 2026-12-28
+- Vendors: Cisco
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+prisma-cloud-mcp 0.1.0 (Score: 0)
+- Summary: Token-efficient, zero-dependency Model Context Protocol (MCP) server for Palo Alto Prisma Cloud CSPM & Compute CNAPP API
+- Source: https://pypi.org/project/prisma-cloud-mcp/0.1.0/
+- Date: 2026-12-28
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+prisma-cloud-mcp added to PyPI (Score: 0)
+- Summary: Token-efficient, zero-dependency Model Context Protocol (MCP) server for Palo Alto Prisma Cloud CSPM & Compute CNAPP API
+- Source: https://pypi.org/project/prisma-cloud-mcp/
+- Date: 2026-12-28
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Show HN: Kumo Domain recon – Web recon Tool, 33 modules, no API key needed (Score: 0)
+- Summary: Kumo 蜘蛛 is a domain OSINT &amp; web security reconnaissance framework. Drop a domain,  get everything back in real time across 33 parallel modules: DNS, open ports, leaked credentials, infostealer ...
+- Source: https://github.com/karim852/KUMO-Domain-Recon-Tool
+- Date: 2026-12-27
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+defender-cloud-apps-neomundi added to PyPI (Score: 0)
+- Summary: Shadow AI discovery connector for Microsoft Defender for Cloud Apps: classifies Cloud App Discovery's aggregated per-app report against a known-AI-service reference list, metadata only, with no NeoMundi API call.
+- Source: https://pypi.org/project/defender-cloud-apps-neomundi/
+- Date: 2026-12-27
+- Vendors: Microsoft
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+One Extra CD-ROM Burned During a 2003 Tape Rescue Saved Almost 15,000 Xerox PARC Alto Files for the Web (Score: 0)
+- Summary: Apple engineer Al Kossow and retired Adobe scientist Paul McJones teamed up with the Computer History Museum to turn decades of 9-track and 8mm backups into browsable HTML and PDF pages.
+- Source: https://lockergnome.com/xerox-parc-alto-archive-tape-migration-cd-rom/
+- Date: 2026-12-27
+- Vendors: None
+- Topics: None
+
+7 Data Center Firewall Options for AI Workloads (Score: 0)
+- Summary: A gateway’s speed matters only for the traffic that actually crosses it.
+- Source: https://www.smartdatacollective.com/data-center-firewalls-ai-workloads/
+- Date: 2026-12-24
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+6 Best Shadow AI Detection Tools to Find Unapproved AI Agents and Tools (Score: 0)
+- Summary: Compare 6 Shadow AI detection tools to identify unauthorized AI agents, personal accounts, MCP servers and plugins running on employee devices.
+- Source: https://hackread.com/best-shadow-ai-detection-tools/
+- Date: 2026-12-24
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope (Score: 0)
+- Summary: This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.
+- Source: https://www.wired.com/story/expired-tired-wired-ai-religion/
+- Date: 2026-12-24
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+voidly-verify added to PyPI (Score: 0)
+- Summary: Zero-dependency CLI and Python library to verify Voidly's multi-source censorship observatory (Voidly Probes + OONI + CensoredPlanet + IODA), DPI midbox fingerprints, circumvention reachability, Sentinel HMAC alerts, and VPN gateway health.
+- Source: https://pypi.org/project/voidly-verify/
+- Date: 2026-12-24
+- Vendors: None
+- Topics: None
+
+Diving Back into Made in Abyss with Director Masayuki Kojima, Composer Kevin Penkin (Score: 0)
+- Summary: New surprises awaiting Riko, Reg, Nanachi, Faputa and the rest of the cast in this latest adventure in Made in Abyss: Awakening Mystery film.
+- Source: https://www.animenewsnetwork.com/interview/2026-12-22/diving-back-into-made-in-abyss-with-director-masayuki-kojima-composer-kevin-penkin/.244326
+- Date: 2026-12-22
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+Genomic and biochemical analyses identify BAHD acyltransferases involved in alkylamide biosynthesis in Echinacea purpurea (Score: 0)
+- Summary: Echinacea produces bioactive compounds called alkylamides, but how plants make them remains poorly understood. By combining genome analysis and biochemical experiments, the authors identify two enzymes involved in alkylamide production in this medicinal plant.
+- Source: https://www.nature.com/articles/s41467-026-81227-8
+- Date: 2026-12-22
+- Vendors: None
+- Topics: AI-driven networking, network automation, cybersecurity, cloud networking, job skills
+
+=== Changes in Network Engineering Job Skills and Certifications ===
+- Demand for skills in AI-augmented tools like Cisco AI Canvas and Palo Alto Precision AI is growing.
+- Certifications such as Cisco DevNet (evolving to CCNA/CCNP Automation) are critical for 2026.
+- Zero Trust Architecture (ZTA) expertise, supported by tools like Prisma and Duo, is increasingly required.
